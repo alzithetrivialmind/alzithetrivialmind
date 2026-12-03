@@ -1,18 +1,27 @@
-Hi, I'm Alzi 👋
-Systems builder in heavy industry, based in Batam, Indonesia. I digitalize shipyard workflows, migrate legacy systems to ERPNext, run self-hosted infrastructure, and ship my own software on the side.
+### Alzi
 
-🏗️ IT Systems Specialist at PT Palma Progress Shipyard
-🧩 Founder of CV Digisentral Solusi (ERPNext / Frappe implementation)
-📸 Indie founder of SnapCuller, a photo culling app for photographers
+Systems engineer in shipbuilding. Batam, Indonesia.
 
-What I build
+I build the software and infrastructure a shipyard runs on, and ship my own products on the side.
 
-🧾 ERPNext migrations, custom Frappe apps, inventory & FIFO valuation
-⏱️ Attendance system for Fingerspot machines via Cloud API
-🚜 Equipment control, Bollard Pull Test, and weighing hardware apps
-🖥️ Synology, Ubuntu, MikroTik, CCTV and backup pipelines
+**Now**
 
-Stack: Python · FastAPI · ERPNext / Frappe · Next.js · React · PostgreSQL · Docker · n8n
+- IT Systems Specialist, PT Palma Progress Shipyard
+- Founder, CV Digisentral Solusi
+- Maker of [SnapCuller](https://snapculler.com), a lightweight photo culler
 
+**Work**
 
-📫 alzi.work · Substack · snapculler.com
+- ERPNext migrations and custom Frappe apps
+- Attendance, equipment and vessel test systems for the yard
+- Self-hosted infrastructure: Synology, Ubuntu, MikroTik, CCTV backup
+
+**Stack**
+
+Python · FastAPI · Frappe · Next.js · PostgreSQL · Docker
+
+<img src="assets/maple.jpg" width="280" alt="Maple, a leopard gecko">
+
+---
+
+[alzi.work](https://alzi.work) · [Substack](https://substack.com/@notesbyalzi) · [snapculler.com](https://snapculler.com)
