@@ -1,3 +1,5 @@
+<img src="assets/maple.jpg" width="280" alt="Maple, a leopard gecko">
+
 ### Alzi
 
 Systems engineer in shipbuilding. Batam, Indonesia.
@@ -19,8 +21,6 @@ I build the software and infrastructure a shipyard runs on, and ship my own prod
 **Stack**
 
 Python · FastAPI · Frappe · Next.js · PostgreSQL · Docker
-
-<img src="assets/maple.jpg" width="280" alt="Maple, a leopard gecko">
 
 ---
 
